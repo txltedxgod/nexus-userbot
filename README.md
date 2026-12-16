@@ -1,4 +1,6 @@
 # ✦ NEXUS USERBOT ✦
+
+[English](README.md) · [Українська](README.uk.md)
 > **Next-Generation High-Performance Modular Telegram Userbot with Luxury Premium Emoji UI & Dynamic Hot-Reloading**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
