@@ -1,4 +1,4 @@
-import time
+import asyncio
 from typing import Optional
 from telethon.tl.custom import Message
 from telethon.tl.functions.messages import DeleteMessagesRequest
@@ -41,7 +41,7 @@ class AdminModule(BaseModule):
                 chat,
                 self.ui.success(f"Purged **{len(msgs_to_delete)}** messages.", title="PURGE COMPLETE")
             )
-            time.sleep(2)
+            await asyncio.sleep(2)
             await notice.delete()
         except Exception as e:
             await message.edit(self.ui.error(f"Failed to purge messages: {e}"))
